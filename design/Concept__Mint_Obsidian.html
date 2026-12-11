@@ -1,0 +1,280 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izypark — Mint Obsidian</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d5ead4f75e5c9cb0===../../design-systems/parq-mint-obsidian/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFFFFF',
+        'on-primary': '#0A0D0B',
+        'accent': '#74E39A',
+        'on-accent': '#08140C',
+        'surface': '#0B0F0D',
+        'surface-container': '#151A17',
+        'surface-container-high': '#1B211E',
+        'on-surface': '#F8FAFC',
+        'on-surface-variant': '#94A3B8',
+        'status-open': '#74E39A',
+        'on-status-open': '#08140C',
+        'outline': '#262E29',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'hero': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'pin': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'hero-metric': ['26px', { lineHeight: '32px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'card-title': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'button-label': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'pin-price': ['13px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+
+  <main class="relative w-full max-w-[390px] min-h-screen mx-auto bg-surface overflow-hidden flex flex-col justify-between">
+
+    <!-- Full-screen dark obsidian-forest monochrome map of Casablanca -->
+    <div class="absolute inset-0 z-0 pointer-events-none select-none" aria-hidden="true">
+      <svg viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
+        <rect width="390" height="844" fill="#0B0F0D"></rect>
+
+        <!-- Urban City Blocks -->
+        <rect x="24" y="90" width="96" height="72" rx="6" fill="#111714"></rect>
+        <rect x="136" y="84" width="110" height="78" rx="6" fill="#111714"></rect>
+        <rect x="262" y="96" width="104" height="68" rx="6" fill="#111714"></rect>
+        <rect x="18" y="182" width="102" height="94" rx="6" fill="#111714"></rect>
+        <rect x="142" y="186" width="98" height="88" rx="6" fill="#111714"></rect>
+        <rect x="256" y="184" width="112" height="92" rx="6" fill="#111714"></rect>
+        <rect x="28" y="302" width="92" height="106" rx="6" fill="#111714"></rect>
+        <rect x="146" y="300" width="94" height="108" rx="8" fill="#141B17" stroke="#262E29" stroke-width="1"></rect>
+        <rect x="260" y="304" width="106" height="96" rx="6" fill="#111714"></rect>
+        <rect x="20" y="432" width="108" height="88" rx="6" fill="#111714"></rect>
+        <rect x="148" y="430" width="96" height="92" rx="6" fill="#111714"></rect>
+        <rect x="264" y="424" width="102" height="98" rx="6" fill="#111714"></rect>
+
+        <!-- Secondary Streets -->
+        <path d="M0 172 L390 176" stroke="#171F1B" stroke-width="4"></path>
+        <path d="M0 288 L390 292" stroke="#171F1B" stroke-width="5"></path>
+        <path d="M0 532 L390 526" stroke="#171F1B" stroke-width="4"></path>
+        <path d="M130 0 L124 844" stroke="#171F1B" stroke-width="4"></path>
+        <path d="M250 0 L254 844" stroke="#171F1B" stroke-width="4"></path>
+
+        <!-- Major Casablanca Arteries -->
+        <path d="M-10 416 C110 412, 240 418, 400 408" stroke="#1E2823" stroke-width="10"></path>
+        <path d="M136 -10 L130 854" stroke="#1E2823" stroke-width="9"></path>
+        <path d="M-10 236 L400 112" stroke="#1A231E" stroke-width="7"></path>
+
+        <!-- Twin Center Roundabout -->
+        <circle cx="132" cy="414" r="14" fill="#0B0F0D" stroke="#262E29" stroke-width="3"></circle>
+
+        <!-- Street Labels -->
+        <text x="158" y="402" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="500">Bd Al Massira Al Khadra</text>
+        <text x="142" y="264" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="500" transform="rotate(-90 142 264)">Bd Zerktouni</text>
+        <text x="240" y="150" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="500" transform="rotate(-17 240 150)">Bd d&#39;Anfa</text>
+
+        <!-- Active Mint Route Path -->
+        <path d="M84 486 L132 456 L132 414 L188 352" stroke="#74E39A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"></path>
+
+        <!-- Connected Vehicle Marker -->
+        <circle cx="84" cy="486" r="14" fill="#74E39A" fill-opacity="0.16"></circle>
+        <circle cx="84" cy="486" r="7" fill="#74E39A" stroke="#0B0F0D" stroke-width="2"></circle>
+      </svg>
+    </div>
+
+    <!-- Interactive Price Pins -->
+    <div class="absolute inset-0 z-10 pointer-events-none" aria-label="Casablanca parking price pins">
+      <button type="button" data-name="Twin Center Underground" data-status="Automated gate • 18 spots open" data-distance="250 m" data-duration="(2 min)" data-rate="10 DH/hr" aria-pressed="true" style="top: 312px; left: 150px;" class="map-pin pointer-events-auto absolute min-h-[36px] px-md py-xs rounded-full bg-accent text-on-accent font-pin text-pin-price tabular-nums inline-flex items-center justify-center transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+        <span data-design-text-token="pin-price">10 DH/h</span>
+      </button>
+
+      <button type="button" data-name="Racine Central Garage" data-status="Automated gate • 11 spots open" data-distance="420 m" data-duration="(4 min)" data-rate="12 DH/hr" aria-pressed="false" style="top: 214px; left: 264px;" class="map-pin pointer-events-auto absolute min-h-[36px] px-md py-xs rounded-full bg-surface-container border border-on-surface/10 text-on-surface font-pin text-pin-price tabular-nums inline-flex items-center justify-center transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span data-design-text-token="pin-price">12 DH/h</span>
+      </button>
+
+      <button type="button" data-name="Maarif Zerktouni Lot" data-status="Valet &amp; gate • 6 spots open" data-distance="610 m" data-duration="(5 min)" data-rate="15 DH/hr" aria-pressed="false" style="top: 422px; left: 258px;" class="map-pin pointer-events-auto absolute min-h-[36px] px-md py-xs rounded-full bg-surface-container border border-on-surface/10 text-on-surface font-pin text-pin-price tabular-nums inline-flex items-center justify-center transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <span data-design-text-token="pin-price">15 DH/h</span>
+      </button>
+    </div>
+
+    <!-- Top Floating Controls -->
+    <header class="relative z-20 pt-xl px-lg flex flex-col gap-md">
+      <div class="flex items-center justify-between gap-md">
+        <div class="min-h-[48px] px-lg rounded-full bg-surface-container border border-on-surface/10 text-on-surface font-label text-label-md inline-flex items-center gap-sm">
+          <span class="w-2 h-2 rounded-full bg-status-open shrink-0" aria-hidden="true"></span>
+          <span data-design-text-token="label-md">Park Now • Connected Car</span>
+        </div>
+
+        <button type="button" aria-label="Voice search" class="w-[48px] h-[48px] shrink-0 rounded-full bg-surface-container border border-on-surface/10 text-on-surface inline-flex items-center justify-center transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">mic</span>
+        </button>
+      </div>
+
+      <nav aria-label="Parking discovery filters" class="flex items-center gap-md overflow-x-auto no-scrollbar">
+        <button aria-pressed="true" type="button" class="filter-chip min-h-[44px] px-lg rounded-full bg-primary text-on-primary font-label text-label-md inline-flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span data-design-text-token="label-md">Near Me</span>
+        </button>
+
+        <button aria-pressed="false" type="button" class="filter-chip min-h-[44px] px-lg rounded-full bg-surface-container border border-on-surface/10 text-on-surface font-label text-label-md inline-flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span data-design-text-token="label-md">Along Route</span>
+        </button>
+
+        <button aria-pressed="false" type="button" class="filter-chip min-h-[44px] px-lg rounded-full bg-surface-container border border-on-surface/10 text-on-surface font-label text-label-md inline-flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span data-design-text-token="label-md">Saved</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Bottom Mint-Obsidian Discovery Sheet -->
+    <section class="relative z-20 px-lg pb-xl" aria-label="Selected parking facility">
+      <article class="w-full rounded-lg bg-surface-container border border-on-surface/10 p-xl flex flex-col gap-lg">
+        <header class="flex flex-col gap-xs">
+          <div class="flex items-center gap-sm">
+            <span class="w-2 h-2 rounded-full bg-status-open shrink-0" aria-hidden="true"></span>
+            <p id="card-status" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">Automated gate • 18 spots open</p>
+          </div>
+          <h1 id="card-title" data-design-text-token="card-title" class="font-title text-card-title text-on-surface">Twin Center Underground</h1>
+        </header>
+
+        <!-- Reference-inspired Twin Metric Tiles with Circular Icon Badges -->
+        <div class="grid grid-cols-[1.35fr_1fr] gap-md">
+          <div class="min-w-0 rounded-md bg-surface-container-high border border-on-surface/10 p-md flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Distance</span>
+              <span class="w-7 h-7 rounded-full border border-on-surface/10 inline-flex items-center justify-center text-on-surface-variant">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">near_me</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-xs whitespace-nowrap">
+              <span id="card-distance" data-design-text-token="hero-metric" class="font-hero text-hero-metric text-on-surface tabular-nums">250 m</span>
+              <span id="card-duration" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">(2 min)</span>
+            </div>
+          </div>
+
+          <div class="min-w-0 rounded-md bg-surface-container-high border border-on-surface/10 p-md flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Rate</span>
+              <span class="w-7 h-7 rounded-full border border-on-surface/10 inline-flex items-center justify-center text-on-surface-variant">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">local_parking</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-xs whitespace-nowrap">
+              <span id="card-rate" data-design-text-token="hero-metric" class="font-hero text-hero-metric text-on-surface tabular-nums">10</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">DH/hr</span>
+            </div>
+          </div>
+        </div>
+
+        <footer>
+          <button type="button" class="w-full min-h-[52px] px-xl py-md rounded-full bg-primary text-on-primary font-label text-button-label inline-flex items-center justify-center gap-sm transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:opacity-80">
+            <span data-design-text-token="button-label">Select &amp; Route</span>
+          </button>
+        </footer>
+      </article>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      const pins = document.querySelectorAll('.map-pin');
+      const filterChips = document.querySelectorAll('.filter-chip');
+      const cardStatus = document.getElementById('card-status');
+      const cardTitle = document.getElementById('card-title');
+      const cardDistance = document.getElementById('card-distance');
+      const cardDuration = document.getElementById('card-duration');
+      const cardRate = document.getElementById('card-rate');
+
+      pins.forEach((pin) => {
+        pin.addEventListener('click', () => {
+          pins.forEach((p) => {
+            p.setAttribute('aria-pressed', 'false');
+            p.classList.remove('bg-accent', 'text-on-accent');
+            p.classList.add('bg-surface-container', 'border', 'border-on-surface/10', 'text-on-surface');
+          });
+          pin.setAttribute('aria-pressed', 'true');
+          pin.classList.remove('bg-surface-container', 'border', 'border-on-surface/10', 'text-on-surface');
+          pin.classList.add('bg-accent', 'text-on-accent');
+
+          cardStatus.textContent = pin.dataset.status;
+          cardTitle.textContent = pin.dataset.name;
+          cardDistance.textContent = pin.dataset.distance;
+          cardDuration.textContent = pin.dataset.duration;
+          cardRate.textContent = pin.dataset.rate.replace(' DH/hr', '');
+        });
+      });
+
+      filterChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          filterChips.forEach((c) => {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-primary', 'text-on-primary');
+            c.classList.add('bg-surface-container', 'border', 'border-on-surface/10', 'text-on-surface');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('bg-surface-container', 'border', 'border-on-surface/10', 'text-on-surface');
+          chip.classList.add('bg-primary', 'text-on-primary');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

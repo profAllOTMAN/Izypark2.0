@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izypark — Active Route &amp; Gate Entry</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d5ead4f75e5c9cb0===../../design-systems/parq-mint-obsidian/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFFFFF',
+        'on-primary': '#0A0D0B',
+        'accent': '#74E39A',
+        'on-accent': '#08140C',
+        'surface': '#0B0F0D',
+        'surface-container': '#151A17',
+        'surface-container-high': '#1B211E',
+        'on-surface': '#F8FAFC',
+        'on-surface-variant': '#94A3B8',
+        'status-open': '#74E39A',
+        'on-status-open': '#08140C',
+        'outline': '#262E29',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'hero': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'pin': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'hero-metric': ['26px', { lineHeight: '32px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'card-title': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'button-label': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'pin-price': ['13px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.01em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+
+  <main class="relative w-full max-w-[390px] min-h-screen mx-auto bg-surface overflow-hidden flex flex-col justify-between">
+
+    <!-- Focused Casablanca Navigation Map -->
+    <div class="absolute inset-0 z-0 pointer-events-none select-none" aria-hidden="true">
+      <svg viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
+        <rect width="390" height="844" fill="#0B0F0D"></rect>
+        <rect x="24" y="130" width="96" height="82" rx="6" fill="#111714"></rect>
+        <rect x="136" y="124" width="110" height="88" rx="6" fill="#111714"></rect>
+        <rect x="262" y="136" width="104" height="78" rx="6" fill="#111714"></rect>
+        <rect x="28" y="290" width="92" height="112" rx="6" fill="#111714"></rect>
+        <rect x="146" y="288" width="94" height="114" rx="8" fill="#141B17" stroke="#262E29" stroke-width="1"></rect>
+        <rect x="260" y="294" width="106" height="104" rx="6" fill="#111714"></rect>
+
+        <path d="M0 248 L390 252" stroke="#171F1B" stroke-width="5"></path>
+        <path d="M136 -10 L130 854" stroke="#1E2823" stroke-width="10"></path>
+        <path d="M-10 416 C110 412, 240 418, 400 408" stroke="#1E2823" stroke-width="10"></path>
+
+        <circle cx="132" cy="414" r="14" fill="#0B0F0D" stroke="#262E29" stroke-width="3"></circle>
+
+        <!-- Solid Active Guidance Line -->
+        <path d="M132 488 L132 414 L194 344" stroke="#74E39A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+
+        <!-- Vehicle Navigation Arrow -->
+        <circle cx="132" cy="488" r="16" fill="#74E39A" fill-opacity="0.18"></circle>
+        <circle cx="132" cy="488" r="8" fill="#74E39A" stroke="#0B0F0D" stroke-width="2"></circle>
+
+        <!-- Destination Pin -->
+        <circle cx="194" cy="344" r="8" fill="#FFFFFF" stroke="#0B0F0D" stroke-width="2.5"></circle>
+      </svg>
+    </div>
+
+    <!-- Top Turn-by-Turn Guidance Banner -->
+    <header class="relative z-20 pt-xl px-lg">
+      <div class="w-full rounded-lg bg-surface-container border border-on-surface/10 p-lg flex items-center gap-lg">
+        <div class="w-12 h-12 rounded-md bg-accent text-on-accent flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[26px]" aria-hidden="true">turn_right</span>
+        </div>
+        <div class="flex flex-col gap-xs min-w-0">
+          <span data-design-text-token="hero-metric" class="font-hero text-hero-metric text-on-surface tabular-nums">120 m</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Turn right onto Bd Al Massira Al Khadra</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Bottom Active Route & Gate Entry Sheet -->
+    <section class="relative z-20 px-lg pb-xl" aria-label="Active route and gate entry">
+      <article class="w-full rounded-lg bg-surface-container border border-on-surface/10 p-xl flex flex-col gap-lg">
+        <header class="flex flex-col gap-xs">
+          <div class="flex items-center gap-sm">
+            <span class="w-2 h-2 rounded-full bg-status-open shrink-0" aria-hidden="true"></span>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-accent tabular-nums">Gate linked • Plate recognition ready</p>
+          </div>
+          <h1 data-design-text-token="card-title" class="font-title text-card-title text-on-surface">Twin Center Underground</h1>
+        </header>
+
+        <div class="grid grid-cols-[1.2fr_1fr] gap-md">
+          <div class="min-w-0 rounded-md bg-surface-container-high border border-on-surface/10 p-md flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Arrival</span>
+              <span class="w-7 h-7 rounded-full border border-on-surface/10 inline-flex items-center justify-center text-on-surface-variant">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-xs whitespace-nowrap">
+              <span data-design-text-token="hero-metric" class="font-hero text-hero-metric text-on-surface tabular-nums">2 min</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">(250 m)</span>
+            </div>
+          </div>
+
+          <div class="min-w-0 rounded-md bg-surface-container-high border border-on-surface/10 p-md flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Bay</span>
+              <span class="w-7 h-7 rounded-full border border-on-surface/10 inline-flex items-center justify-center text-on-surface-variant">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">local_parking</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-xs whitespace-nowrap">
+              <span data-design-text-token="hero-metric" class="font-hero text-hero-metric text-on-surface tabular-nums">B-13</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">P2</span>
+            </div>
+          </div>
+        </div>
+
+        <footer class="grid grid-cols-[1fr_1.4fr] gap-md">
+          <button type="button" class="min-h-[52px] px-lg py-md rounded-full bg-surface-container-high border border-on-surface/10 text-on-surface font-label text-button-label inline-flex items-center justify-center">
+            <span data-design-text-token="button-label">End Route</span>
+          </button>
+          <button type="button" class="min-h-[52px] px-lg py-md rounded-full bg-primary text-on-primary font-label text-button-label inline-flex items-center justify-center gap-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sensor_door</span>
+            <span data-design-text-token="button-label">Open Gate</span>
+          </button>
+        </footer>
+      </article>
+    </section>
+
+  </main>
+
+
+
+</body></html>

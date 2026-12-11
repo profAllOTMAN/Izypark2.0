@@ -1,0 +1,1 @@
+make and use right real map and keep design system this for mobile first and will be for cockpit  You can hotlink images from the html

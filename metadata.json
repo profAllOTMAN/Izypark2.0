@@ -1,0 +1,11 @@
+{
+  "name": "Izypark — Mint Obsidian",
+  "description": "Mobile-first and cockpit connected-car parking discovery, live Casablanca map routing, voice search, and automated gate entry.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
